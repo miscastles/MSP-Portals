@@ -1,0 +1,52 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+FontName VQJDIH+ArialMT
+FontSubfamily Regular
+UniqueID VQJDIH+ArialMT
+FullName VQJDIH+ArialMT
+Version Version 7.03
+PostScriptName ArialMT
+Description BCDFEE+ArialMT89888obj10
+Weight Medium
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 0
+UnderlinePosition 0
+FontHeightOffset 0
+Ascender 905
+Descender -212
+FontBBox -665 -325 2000 1040
+StartCharMetrics 30
+U 49 ; WX 556 ; N uni0031 ; G 28
+U 50 ; WX 556 ; N uni0032 ; G 29
+U 78 ; WX 722 ; N uni004e ; G 24
+U 91 ; WX 278 ; N uni005b ; G 12
+U 93 ; WX 278 ; N uni005d ; G 14
+U 95 ; WX 556 ; N uni005f ; G 10
+U 97 ; WX 556 ; N uni0061 ; G 13
+U 98 ; WX 556 ; N uni0062 ; G 21
+U 99 ; WX 500 ; N uni0063 ; G 4
+U 100 ; WX 556 ; N uni0064 ; G 2
+U 101 ; WX 556 ; N uni0065 ; G 7
+U 102 ; WX 278 ; N uni0066 ; G 22
+U 103 ; WX 556 ; N uni0067 ; G 20
+U 104 ; WX 556 ; N uni0068 ; G 25
+U 105 ; WX 222 ; N uni0069 ; G 19
+U 107 ; WX 500 ; N uni006b ; G 27
+U 108 ; WX 222 ; N uni006c ; G 16
+U 109 ; WX 833 ; N uni006d ; G 6
+U 110 ; WX 556 ; N uni006e ; G 8
+U 111 ; WX 556 ; N uni006f ; G 3
+U 112 ; WX 556 ; N uni0070 ; G 15
+U 114 ; WX 333 ; N uni0072 ; G 23
+U 115 ; WX 500 ; N uni0073 ; G 18
+U 116 ; WX 278 ; N uni0074 ; G 9
+U 117 ; WX 556 ; N uni0075 ; G 5
+U 120 ; WX 500 ; N uni0078 ; G 26
+U 121 ; WX 500 ; N uni0079 ; G 17
+U 123 ; WX 334 ; N uni007b ; G 1
+U 125 ; WX 334 ; N uni007d ; G 11
+EndCharMetrics
+EndFontMetrics

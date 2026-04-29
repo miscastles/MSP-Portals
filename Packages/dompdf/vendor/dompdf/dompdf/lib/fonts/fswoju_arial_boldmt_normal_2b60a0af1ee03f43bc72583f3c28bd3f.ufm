@@ -1,0 +1,76 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+FontName FSWOJU+Arial-BoldMT
+FontSubfamily Bold
+UniqueID FSWOJU+Arial-BoldMT
+FullName FSWOJU+Arial-BoldMT
+Version Version 7.03
+PostScriptName Arial-BoldMT
+Description BCDJEE+Arial-BoldMT84776obj33
+Weight Bold
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 0
+UnderlinePosition 0
+FontHeightOffset 0
+Ascender 905
+Descender -212
+FontBBox -628 -376 2000 1056
+StartCharMetrics 54
+U 32 ; WX 278 ; N uni0020 ; G 1
+U 43 ; WX 584 ; N uni002b ; G 49
+U 45 ; WX 333 ; N uni002d ; G 23
+U 46 ; WX 278 ; N uni002e ; G 47
+U 47 ; WX 278 ; N uni002f ; G 51
+U 48 ; WX 556 ; N uni0030 ; G 46
+U 49 ; WX 556 ; N uni0031 ; G 43
+U 50 ; WX 556 ; N uni0032 ; G 48
+U 51 ; WX 556 ; N uni0033 ; G 53
+U 53 ; WX 556 ; N uni0035 ; G 44
+U 65 ; WX 722 ; N uni0041 ; G 28
+U 66 ; WX 722 ; N uni0042 ; G 34
+U 67 ; WX 722 ; N uni0043 ; G 17
+U 68 ; WX 722 ; N uni0044 ; G 35
+U 69 ; WX 667 ; N uni0045 ; G 52
+U 70 ; WX 611 ; N uni0046 ; G 27
+U 73 ; WX 278 ; N uni0049 ; G 36
+U 76 ; WX 611 ; N uni004c ; G 40
+U 77 ; WX 833 ; N uni004d ; G 39
+U 78 ; WX 722 ; N uni004e ; G 26
+U 79 ; WX 778 ; N uni004f ; G 31
+U 80 ; WX 667 ; N uni0050 ; G 7
+U 82 ; WX 722 ; N uni0052 ; G 29
+U 83 ; WX 667 ; N uni0053 ; G 3
+U 84 ; WX 611 ; N uni0054 ; G 41
+U 86 ; WX 667 ; N uni0056 ; G 50
+U 89 ; WX 667 ; N uni0059 ; G 33
+U 91 ; WX 333 ; N uni005b ; G 2
+U 93 ; WX 333 ; N uni005d ; G 14
+U 97 ; WX 556 ; N uni0061 ; G 18
+U 98 ; WX 611 ; N uni0062 ; G 21
+U 99 ; WX 556 ; N uni0063 ; G 15
+U 100 ; WX 611 ; N uni0064 ; G 24
+U 101 ; WX 556 ; N uni0065 ; G 6
+U 102 ; WX 333 ; N uni0066 ; G 38
+U 103 ; WX 611 ; N uni0067 ; G 30
+U 104 ; WX 611 ; N uni0068 ; G 13
+U 105 ; WX 278 ; N uni0069 ; G 10
+U 107 ; WX 556 ; N uni006b ; G 16
+U 108 ; WX 278 ; N uni006c ; G 5
+U 109 ; WX 889 ; N uni006d ; G 37
+U 110 ; WX 611 ; N uni006e ; G 19
+U 111 ; WX 611 ; N uni006f ; G 4
+U 112 ; WX 611 ; N uni0070 ; G 9
+U 114 ; WX 389 ; N uni0072 ; G 8
+U 115 ; WX 556 ; N uni0073 ; G 12
+U 116 ; WX 333 ; N uni0074 ; G 11
+U 117 ; WX 611 ; N uni0075 ; G 20
+U 118 ; WX 556 ; N uni0076 ; G 25
+U 119 ; WX 778 ; N uni0077 ; G 45
+U 120 ; WX 556 ; N uni0078 ; G 42
+U 121 ; WX 556 ; N uni0079 ; G 22
+U 122 ; WX 500 ; N uni007a ; G 32
+EndCharMetrics
+EndFontMetrics

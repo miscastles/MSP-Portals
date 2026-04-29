@@ -1,0 +1,41 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+FontName NDGDVF+Verdana-BoldItalic
+FontSubfamily Bold Italic
+UniqueID NDGDVF+Verdana-BoldItalic
+FullName NDGDVF+Verdana-BoldItalic
+Version Version 5.33
+PostScriptName Verdana-BoldItalic
+Description BCEAEE+Verdana-BoldItalic24940obj92
+Weight Bold
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 0
+UnderlinePosition 0
+FontHeightOffset 0
+Ascender 1005
+Descender -210
+FontBBox -537 -303 1756 1072
+StartCharMetrics 19
+U 78 ; WX 847 ; N uni004e ; G 17
+U 91 ; WX 543 ; N uni005b ; G 1
+U 93 ; WX 543 ; N uni005d ; G 9
+U 97 ; WX 668 ; N uni0061 ; G 16
+U 98 ; WX 699 ; N uni0062 ; G 13
+U 99 ; WX 588 ; N uni0063 ; G 5
+U 100 ; WX 699 ; N uni0064 ; G 8
+U 101 ; WX 664 ; N uni0065 ; G 3
+U 102 ; WX 422 ; N uni0066 ; G 10
+U 104 ; WX 712 ; N uni0068 ; G 6
+U 105 ; WX 342 ; N uni0069 ; G 7
+U 108 ; WX 342 ; N uni006c ; G 12
+U 109 ; WX 1058 ; N uni006d ; G 2
+U 110 ; WX 712 ; N uni006e ; G 15
+U 111 ; WX 686 ; N uni006f ; G 18
+U 114 ; WX 497 ; N uni0072 ; G 4
+U 115 ; WX 593 ; N uni0073 ; G 14
+U 117 ; WX 712 ; N uni0075 ; G 11
+EndCharMetrics
+EndFontMetrics

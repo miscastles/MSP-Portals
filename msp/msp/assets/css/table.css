@@ -1,0 +1,50 @@
+.fixed-column {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background-color: #343a40;
+    color: white;
+}
+
+.fixed-column-name {
+    position: sticky;
+    left: 60px;
+    z-index: 1;
+    background-color: #343a40;
+    color: white;
+    min-width: 150px;
+}
+
+/* For body cells */
+#merchant-data tr td.fixed-column {
+    background-color: white;
+    color: inherit;
+}
+
+#merchant-data tr td.fixed-column-name {
+    background-color: white;
+    color: inherit;
+}
+
+.table-responsive {
+    position: relative;
+    overflow-x: auto;
+    overflow-y: auto;
+    max-height: 80vh;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Sticky header */
+#merchantTable thead th {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #212529;
+    color: white;
+}
+
+/* ID header cell - sticky on both axes */
+#merchantTable thead th.fixed-column {
+    z-index: 200;
+    background-color: #212529;
+}

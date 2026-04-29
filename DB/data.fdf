@@ -1,0 +1,14 @@
+%FDF-1.2
+1 0 obj
+<<
+/FDF <<
+/Fields [
+<< /T (tid_companyname) /V (ABC Corporation) >>
+<< /T (tid_address) /V (123 Main St, Manila) >>
+]
+>>
+>>
+endobj
+trailer
+<< /Root 1 0 R >>
+%%EOF

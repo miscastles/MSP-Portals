@@ -1,0 +1,46 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+FontName FTREJM+Arial-BoldMT
+FontSubfamily Bold
+UniqueID FTREJM+Arial-BoldMT
+FullName FTREJM+Arial-BoldMT
+Version Version 7.03
+PostScriptName Arial-BoldMT
+Description BCDIEE+Arial-BoldMT84776obj28
+Weight Bold
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 0
+UnderlinePosition 0
+FontHeightOffset 0
+Ascender 905
+Descender -212
+FontBBox -628 -376 2000 1056
+StartCharMetrics 24
+U 65 ; WX 722 ; N uni0041 ; G 20
+U 77 ; WX 833 ; N uni004d ; G 19
+U 79 ; WX 778 ; N uni004f ; G 23
+U 80 ; WX 667 ; N uni0050 ; G 22
+U 91 ; WX 333 ; N uni005b ; G 1
+U 93 ; WX 333 ; N uni005d ; G 9
+U 97 ; WX 556 ; N uni0061 ; G 8
+U 98 ; WX 611 ; N uni0062 ; G 14
+U 99 ; WX 556 ; N uni0063 ; G 5
+U 100 ; WX 611 ; N uni0064 ; G 10
+U 101 ; WX 556 ; N uni0065 ; G 3
+U 102 ; WX 333 ; N uni0066 ; G 17
+U 104 ; WX 611 ; N uni0068 ; G 6
+U 105 ; WX 278 ; N uni0069 ; G 21
+U 108 ; WX 278 ; N uni006c ; G 18
+U 109 ; WX 889 ; N uni006d ; G 2
+U 110 ; WX 611 ; N uni006e ; G 7
+U 111 ; WX 611 ; N uni006f ; G 15
+U 112 ; WX 611 ; N uni0070 ; G 16
+U 114 ; WX 389 ; N uni0072 ; G 4
+U 115 ; WX 556 ; N uni0073 ; G 12
+U 116 ; WX 333 ; N uni0074 ; G 11
+U 117 ; WX 611 ; N uni0075 ; G 13
+EndCharMetrics
+EndFontMetrics

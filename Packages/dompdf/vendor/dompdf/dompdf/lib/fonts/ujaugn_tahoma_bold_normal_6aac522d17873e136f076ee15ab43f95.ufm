@@ -1,0 +1,42 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+FontName UJAUGN+Tahoma-Bold
+FontSubfamily Bold
+UniqueID UJAUGN+Tahoma-Bold
+FullName UJAUGN+Tahoma-Bold
+Version Version 7.04
+PostScriptName Tahoma-Bold
+Description BCDMEE+Tahoma-Bold42032obj54
+Weight Bold
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 0
+UnderlinePosition 0
+FontHeightOffset 0
+Ascender 1000
+Descender -207
+FontBBox -698 -419 2196 1065
+StartCharMetrics 20
+U 65 ; WX 685 ; N uni0041 ; G 17
+U 67 ; WX 667 ; N uni0043 ; G 18
+U 73 ; WX 483 ; N uni0049 ; G 19
+U 78 ; WX 771 ; N uni004e ; G 15
+U 89 ; WX 670 ; N uni0059 ; G 14
+U 91 ; WX 454 ; N uni005b ; G 1
+U 93 ; WX 454 ; N uni005d ; G 9
+U 97 ; WX 599 ; N uni0061 ; G 3
+U 98 ; WX 632 ; N uni0062 ; G 8
+U 100 ; WX 629 ; N uni0064 ; G 2
+U 101 ; WX 594 ; N uni0065 ; G 5
+U 105 ; WX 302 ; N uni0069 ; G 10
+U 109 ; WX 954 ; N uni006d ; G 12
+U 110 ; WX 640 ; N uni006e ; G 11
+U 114 ; WX 434 ; N uni0072 ; G 13
+U 115 ; WX 515 ; N uni0073 ; G 6
+U 116 ; WX 416 ; N uni0074 ; G 4
+U 117 ; WX 640 ; N uni0075 ; G 7
+U 119 ; WX 890 ; N uni0077 ; G 16
+EndCharMetrics
+EndFontMetrics

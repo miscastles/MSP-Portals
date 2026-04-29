@@ -1,0 +1,47 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+FontName IAEQTC+Calibri-Bold
+FontSubfamily Bold
+UniqueID IAEQTC+Calibri-Bold
+FullName IAEQTC+Calibri-Bold
+Version Version 6.26
+PostScriptName Calibri-Bold
+Description BCDKEE+Calibri-Bold106512obj44
+Weight Bold
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 0
+UnderlinePosition 0
+FontHeightOffset 0
+Ascender 750
+Descender -250
+FontBBox -519 -349 1263 1039
+StartCharMetrics 27
+U 49 ; WX 507 ; N uni0031 ; G 5
+U 50 ; WX 507 ; N uni0032 ; G 15
+U 91 ; WX 325 ; N uni005b ; G 1
+U 93 ; WX 325 ; N uni005d ; G 13
+U 97 ; WX 494 ; N uni0061 ; G 16
+U 98 ; WX 537 ; N uni0062 ; G 23
+U 99 ; WX 418 ; N uni0063 ; G 19
+U 100 ; WX 537 ; N uni0064 ; G 12
+U 101 ; WX 503 ; N uni0065 ; G 6
+U 102 ; WX 316 ; N uni0066 ; G 14
+U 103 ; WX 474 ; N uni0067 ; G 4
+U 104 ; WX 537 ; N uni0068 ; G 20
+U 105 ; WX 246 ; N uni0069 ; G 3
+U 108 ; WX 246 ; N uni006c ; G 9
+U 109 ; WX 813 ; N uni006d ; G 7
+U 110 ; WX 537 ; N uni006e ; G 17
+U 111 ; WX 538 ; N uni006f ; G 10
+U 112 ; WX 537 ; N uni0070 ; G 8
+U 114 ; WX 355 ; N uni0072 ; G 18
+U 115 ; WX 399 ; N uni0073 ; G 2
+U 116 ; WX 347 ; N uni0074 ; G 21
+U 117 ; WX 537 ; N uni0075 ; G 22
+U 121 ; WX 474 ; N uni0079 ; G 11
+U 43136 ; WX 585 ; N unia880 ; G 26
+EndCharMetrics
+EndFontMetrics

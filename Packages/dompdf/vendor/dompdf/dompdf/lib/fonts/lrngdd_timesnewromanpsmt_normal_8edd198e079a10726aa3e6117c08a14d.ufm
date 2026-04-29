@@ -1,0 +1,49 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+FontName LRNGDD+TimesNewRomanPSMT
+FontSubfamily Regular
+UniqueID LRNGDD+TimesNewRomanPSMT
+FullName LRNGDD+TimesNewRomanPSMT
+Version Version 7.05
+PostScriptName TimesNewRomanPSMT
+Description BCECEE+TimesNewRomanPSMT91024obj103
+Weight Medium
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 0
+UnderlinePosition 0
+FontHeightOffset 0
+Ascender 891
+Descender -216
+FontBBox -568 -307 2046 1040
+StartCharMetrics 27
+U 78 ; WX 722 ; N uni004e ; G 24
+U 91 ; WX 333 ; N uni005b ; G 1
+U 93 ; WX 333 ; N uni005d ; G 9
+U 97 ; WX 444 ; N uni0061 ; G 8
+U 98 ; WX 500 ; N uni0062 ; G 10
+U 99 ; WX 444 ; N uni0063 ; G 5
+U 100 ; WX 500 ; N uni0064 ; G 16
+U 101 ; WX 444 ; N uni0065 ; G 3
+U 102 ; WX 333 ; N uni0066 ; G 14
+U 103 ; WX 500 ; N uni0067 ; G 17
+U 104 ; WX 500 ; N uni0068 ; G 6
+U 105 ; WX 278 ; N uni0069 ; G 13
+U 107 ; WX 500 ; N uni006b ; G 25
+U 108 ; WX 278 ; N uni006c ; G 15
+U 109 ; WX 778 ; N uni006d ; G 2
+U 110 ; WX 500 ; N uni006e ; G 7
+U 111 ; WX 500 ; N uni006f ; G 21
+U 112 ; WX 500 ; N uni0070 ; G 20
+U 113 ; WX 500 ; N uni0071 ; G 26
+U 114 ; WX 333 ; N uni0072 ; G 4
+U 115 ; WX 389 ; N uni0073 ; G 12
+U 116 ; WX 278 ; N uni0074 ; G 19
+U 117 ; WX 500 ; N uni0075 ; G 11
+U 118 ; WX 500 ; N uni0076 ; G 22
+U 121 ; WX 500 ; N uni0079 ; G 18
+U 122 ; WX 444 ; N uni007a ; G 23
+EndCharMetrics
+EndFontMetrics

@@ -1,0 +1,66 @@
+{
+    "packages": [
+        {
+            "name": "mbence/opentbs-bundle",
+            "version": "v1.9.7",
+            "version_normalized": "1.9.7.0",
+            "target-dir": "MBence/OpenTBSBundle",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/mbence/OpenTBSBundle.git",
+                "reference": "ecf945f50024ba3997d021e514c75dec9d54ecf0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/mbence/OpenTBSBundle/zipball/ecf945f50024ba3997d021e514c75dec9d54ecf0",
+                "reference": "ecf945f50024ba3997d021e514c75dec9d54ecf0",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.3.0"
+            },
+            "time": "2016-09-13T09:04:07+00:00",
+            "type": "symfony-bundle",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-0": {
+                    "MBence\\OpenTBSBundle": ""
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Bence Meszaros",
+                    "email": "bence@bencemeszaros.com",
+                    "homepage": "http://bencemeszaros.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "OpenTBS Bundle for Symfony - create OpenOffice and Ms Office documents with Symfony",
+            "homepage": "https://github.com/mbence/OpenTBSBundle",
+            "keywords": [
+                "MS Office",
+                "OpenOffice",
+                "OpenTBS",
+                "TBS",
+                "document",
+                "docx",
+                "odt",
+                "pptx",
+                "symfony",
+                "xlsx"
+            ],
+            "support": {
+                "issues": "https://github.com/mbence/OpenTBSBundle/issues",
+                "source": "https://github.com/mbence/OpenTBSBundle/tree/master"
+            },
+            "abandoned": true,
+            "install-path": "../mbence/opentbs-bundle/MBence/OpenTBSBundle"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}
